@@ -1,0 +1,48 @@
+/**
+ * Glass Dark — design tokens
+ * iOS-inspired dark gray palette with glassmorphism variables
+ */
+
+:root {
+	--glass-bg: rgba(28, 28, 30, 0.72);
+	--glass-bg-elevated: rgba(44, 44, 46, 0.78);
+	--glass-bg-solid: #1c1c1e;
+	--glass-bg-solid-elevated: #2c2c2e;
+	--glass-border: rgba(255, 255, 255, 0.08);
+	--glass-border-hover: rgba(255, 255, 255, 0.14);
+	--glass-blur: 20px;
+	--glass-radius: 14px;
+	--glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+	--glass-shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.22);
+
+	--theme-accent: #0a84ff;
+	--theme-accent-soft: rgba(10, 132, 255, 0.18);
+	--theme-text: #f2f2f7;
+	--theme-text-secondary: #8e8e93;
+	--theme-text-tertiary: #636366;
+
+	--theme-surface-0: #000000;
+	--theme-surface-1: #1c1c1e;
+	--theme-surface-2: #2c2c2e;
+	--theme-surface-3: #3a3a3c;
+
+	/* Steam gpColor overrides for native UI consistency */
+	--gpColor-AlmostBlack: var(--theme-surface-0);
+	--gpColor-AlmostWhite: var(--theme-text);
+	--gpColor-DarkSteamBg: var(--theme-surface-1);
+	--gpColor-LightKey: var(--glass-border);
+	--gpColor-MidSteamBg: var(--theme-surface-2);
+	--gpColor-OffWhite: var(--theme-text-secondary);
+	--gpColor-SteamBlue: var(--theme-accent);
+	--gpColor-Blue: var(--theme-accent);
+	--gpColor-Green: #30d158;
+	--gpColor-Red: #ff453a;
+	--gpColor-Yellow: #ffd60a;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+	:root {
+		--glass-bg: rgba(28, 28, 30, 0.96);
+		--glass-bg-elevated: rgba(44, 44, 46, 0.98);
+	}
+}

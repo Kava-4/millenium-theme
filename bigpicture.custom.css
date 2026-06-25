@@ -1,0 +1,14 @@
+/**
+ * Glass Dark — Big Picture (minimal baseline)
+ */
+@import url('tokens.css');
+
+body {
+	background: var(--theme-surface-0) !important;
+	color: var(--theme-text) !important;
+}
+
+[class*='BP'],
+[class*='BigPicture'] {
+	border-radius: var(--glass-radius) !important;
+}

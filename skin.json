@@ -1,0 +1,42 @@
+{
+	"name": "Glass Dark",
+	"author": "Kava-4",
+	"description": "iOS-inspired dark glassmorphism theme for the Steam client — frosted panels, soft corners, and customizable accent color.",
+	"version": "1.0.0",
+	"tags": ["Dark", "Glass", "Minimal", "iOS"],
+	"github": {
+		"owner": "Kava-4",
+		"repo_name": "millenium-theme"
+	},
+	"header_image": "https://raw.githubusercontent.com/Kava-4/millenium-theme/main/assets/header.png",
+	"splash_image": "https://raw.githubusercontent.com/Kava-4/millenium-theme/main/assets/splash.png",
+	"Steam-WebKit": "webkit.css",
+	"UseDefaultPatches": true,
+	"RootColors": "colors.css",
+	"Conditions": {
+		"Glass Blur": {
+			"description": "Frosted glass blur intensity across panels and headers",
+			"default": "20",
+			"tab": "Appearance",
+			"slider": {
+				"cssVariable": "--glass-blur",
+				"min": 8,
+				"max": 32,
+				"step": 2,
+				"unit": "px"
+			}
+		},
+		"Corner Radius": {
+			"description": "Roundness of cards, panels, and buttons",
+			"default": "14",
+			"tab": "Appearance",
+			"slider": {
+				"cssVariable": "--glass-radius",
+				"min": 8,
+				"max": 20,
+				"step": 1,
+				"unit": "px"
+			}
+		}
+	}
+}

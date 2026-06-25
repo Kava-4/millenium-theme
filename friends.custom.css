@@ -1,0 +1,78 @@
+/**
+ * Glass Dark — Friends list & chat
+ */
+@import url('tokens.css');
+@import url('glass.css');
+
+body,
+.friendsui-container,
+[class*='FriendsUI'],
+[class*='ChatRoom'],
+[class*='ChatDialog'] {
+	background: var(--theme-surface-1) !important;
+	color: var(--theme-text) !important;
+}
+
+[class*='FriendListItem'],
+[class*='FriendRow'],
+[class*='ChatRoomGroup'],
+[class*='ChatRoomListGroupItem'] {
+	background: transparent !important;
+	border-radius: calc(var(--glass-radius) - 6px) !important;
+	border: 1px solid transparent !important;
+	transition:
+		background 0.15s ease,
+		border-color 0.15s ease;
+}
+
+[class*='FriendListItem']:hover,
+[class*='FriendRow']:hover,
+[class*='ChatRoomGroup']:hover,
+[class*='ChatRoomListGroupItem']:hover {
+	background: var(--glass-bg) !important;
+	border-color: var(--glass-border) !important;
+}
+
+[class*='Selected'],
+[class*='selected'],
+[class*='Active'] {
+	background: var(--theme-accent-soft) !important;
+	border-color: rgba(10, 132, 255, 0.35) !important;
+}
+
+[class*='ChatRoom'],
+[class*='MessageList'],
+[class*='ChatDialog'] {
+	background: var(--glass-bg) !important;
+	border: 1px solid var(--glass-border) !important;
+	border-radius: var(--glass-radius) !important;
+}
+
+@supports (backdrop-filter: blur(1px)) {
+	[class*='ChatRoom'],
+	[class*='MessageList'],
+	[class*='ChatDialog'] {
+		backdrop-filter: blur(var(--glass-blur));
+		-webkit-backdrop-filter: blur(var(--glass-blur));
+	}
+}
+
+[class*='Message'],
+[class*='ChatMessage'] {
+	border-radius: calc(var(--glass-radius) - 6px) !important;
+}
+
+[class*='Input'],
+[class*='ChatEntry'] textarea,
+[class*='ChatEntry'] input {
+	background: rgba(255, 255, 255, 0.06) !important;
+	border: 1px solid var(--glass-border) !important;
+	border-radius: calc(var(--glass-radius) - 4px) !important;
+	color: var(--theme-text) !important;
+}
+
+[class*='Input']:focus-within,
+[class*='ChatEntry']:focus-within {
+	border-color: var(--theme-accent) !important;
+	box-shadow: 0 0 0 3px var(--theme-accent-soft) !important;
+}

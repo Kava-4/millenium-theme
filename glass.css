@@ -1,0 +1,40 @@
+/**
+ * Glass Dark — reusable glass utilities
+ */
+
+.glass-panel,
+.glass-surface {
+	background: var(--glass-bg);
+	border: 1px solid var(--glass-border);
+	border-radius: var(--glass-radius);
+	box-shadow: var(--glass-shadow-soft);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+	.glass-panel,
+	.glass-surface {
+		backdrop-filter: blur(var(--glass-blur));
+		-webkit-backdrop-filter: blur(var(--glass-blur));
+	}
+}
+
+.glass-panel-elevated,
+.glass-surface-elevated {
+	background: var(--glass-bg-elevated);
+	border: 1px solid var(--glass-border);
+	border-radius: var(--glass-radius);
+	box-shadow: var(--glass-shadow);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+	.glass-panel-elevated,
+	.glass-surface-elevated {
+		backdrop-filter: blur(calc(var(--glass-blur) + 4px));
+		-webkit-backdrop-filter: blur(calc(var(--glass-blur) + 4px));
+	}
+}
+
+.glass-interactive:hover {
+	border-color: var(--glass-border-hover);
+	box-shadow: var(--glass-shadow);
+}

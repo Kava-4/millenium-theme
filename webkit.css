@@ -1,0 +1,109 @@
+/**
+ * Glass Dark — Store & Community web views
+ */
+@import url('tokens.css');
+@import url('glass.css');
+
+html,
+body {
+	background: var(--theme-surface-1) !important;
+	color: var(--theme-text) !important;
+}
+
+body.v6,
+body.v6 .responsive_page_frame,
+.responsive_page_content {
+	background: var(--theme-surface-1) !important;
+	color: var(--theme-text) !important;
+}
+
+/* Header / navigation */
+div.header,
+div#global_header,
+.home_page_content,
+.store_nav,
+.game_area_purchase,
+.queue_ctn,
+.discovery_queue_customize {
+	background: transparent !important;
+}
+
+div#global_header {
+	background: var(--glass-bg) !important;
+	border-bottom: 1px solid var(--glass-border) !important;
+}
+
+@supports (backdrop-filter: blur(1px)) {
+	div#global_header {
+		backdrop-filter: blur(var(--glass-blur));
+		-webkit-backdrop-filter: blur(var(--glass-blur));
+	}
+}
+
+/* Cards & panels */
+.home_ctn,
+.home_page_body_ctn,
+.queue_sub_text,
+.game_area_description,
+.sale_page_background,
+.gp_body,
+.gp_focus,
+.store_capsule,
+.search_result_row,
+.game_background_glow,
+.highlight_ctn,
+.basic_detail_box,
+.block {
+	background: var(--glass-bg) !important;
+	border: 1px solid var(--glass-border) !important;
+	border-radius: var(--glass-radius) !important;
+}
+
+/* Buttons */
+.btnv6_blue_hoverfade,
+.btnv6_green_white_innerfade,
+.btn_medium,
+.btn_small,
+.btnv6_lightblue_hoverfade {
+	border-radius: calc(var(--glass-radius) - 4px) !important;
+}
+
+.btnv6_blue_hoverfade,
+.btnv6_lightblue_hoverfade {
+	background: var(--theme-accent) !important;
+	border: 1px solid transparent !important;
+	color: #fff !important;
+}
+
+/* Discovery Queue plugin button harmonization */
+#discovery-queue-auto-btn {
+	background: var(--theme-accent) !important;
+	border: 1px solid rgba(255, 255, 255, 0.12) !important;
+	border-radius: calc(var(--glass-radius) - 4px) !important;
+	color: #fff !important;
+}
+
+#discovery-queue-auto-status {
+	background: var(--glass-bg-elevated) !important;
+	border: 1px solid var(--glass-border) !important;
+	border-radius: var(--glass-radius) !important;
+	backdrop-filter: blur(var(--glass-blur));
+	-webkit-backdrop-filter: blur(var(--glass-blur));
+}
+
+/* Inputs */
+input[type='text'],
+input[type='search'],
+textarea,
+select {
+	background: rgba(255, 255, 255, 0.06) !important;
+	border: 1px solid var(--glass-border) !important;
+	border-radius: calc(var(--glass-radius) - 6px) !important;
+	color: var(--theme-text) !important;
+}
+
+a,
+.link_bar a,
+.tab {
+	color: var(--theme-accent) !important;
+}

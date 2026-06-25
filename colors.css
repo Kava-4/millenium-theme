@@ -1,0 +1,10 @@
+/**
+ * RootColors — user-customizable accent via Millennium theme settings
+ */
+:root {
+	/**
+	 * @name Accent Color
+	 * @description Links, buttons, focus rings, and highlight color
+	 */
+	--theme-accent: #0a84ff;
+}
